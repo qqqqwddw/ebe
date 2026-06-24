@@ -1,0 +1,262 @@
+{
+  "region_prompts": {
+    "face": {
+      "label_zh": "人脸",
+      "prompts": [
+        "a photo of a face region",
+        "a close-up photo of a face region",
+        "a portrait face region"
+      ]
+    },
+    "object": {
+      "label_zh": "物体",
+      "prompts": [
+        "a photo of an object region",
+        "a close-up photo of an object region",
+        "a manipulated object region"
+      ]
+    },
+    "background": {
+      "label_zh": "背景",
+      "prompts": [
+        "a photo of a background region",
+        "a scene background region",
+        "an image background region"
+      ]
+    },
+    "sky": {
+      "label_zh": "天空",
+      "prompts": [
+        "a photo of the sky region",
+        "a cloudy sky region",
+        "a blue sky region"
+      ]
+    },
+    "ground": {
+      "label_zh": "地面",
+      "prompts": [
+        "a photo of the ground region",
+        "a road surface region",
+        "an outdoor ground region"
+      ]
+    },
+    "wall": {
+      "label_zh": "墙面",
+      "prompts": [
+        "a photo of a wall region",
+        "a building wall region",
+        "an indoor wall region"
+      ]
+    },
+    "vegetation": {
+      "label_zh": "植被",
+      "prompts": [
+        "a photo of vegetation",
+        "a grass region",
+        "a tree region"
+      ]
+    },
+    "road": {
+      "label_zh": "道路",
+      "prompts": [
+        "a photo of a road region",
+        "a street region",
+        "a pavement region"
+      ]
+    },
+    "eyes": {
+      "label_en": "eyes",
+      "label_zh": "eyes",
+      "prompts": [
+        "a close-up photo of eyes",
+        "an eye region on a face",
+        "tampered eyes in a face"
+      ]
+    },
+    "mouth": {
+      "label_en": "mouth",
+      "label_zh": "mouth",
+      "prompts": [
+        "a close-up photo of a mouth",
+        "a mouth region on a face",
+        "tampered mouth region"
+      ]
+    },
+    "nose": {
+      "label_en": "nose",
+      "label_zh": "nose",
+      "prompts": [
+        "a close-up photo of a nose",
+        "a nose region on a face",
+        "tampered nose region"
+      ]
+    },
+    "hair": {
+      "label_en": "hair",
+      "label_zh": "hair",
+      "prompts": [
+        "a hair region",
+        "hair on a head",
+        "tampered hair region"
+      ]
+    },
+    "head": {
+      "label_en": "head",
+      "label_zh": "head",
+      "prompts": [
+        "a head region on a person or animal",
+        "a close-up photo of an animal head",
+        "tampered head region"
+      ]
+    },
+    "neck": {
+      "label_en": "neck",
+      "label_zh": "neck",
+      "prompts": [
+        "a neck region on a person or animal",
+        "a giraffe neck region",
+        "tampered neck region"
+      ]
+    },
+    "mane": {
+      "label_en": "mane",
+      "label_zh": "mane",
+      "prompts": [
+        "a horse mane region",
+        "hair along a horse neck",
+        "tampered animal mane"
+      ]
+    },
+    "tail": {
+      "label_en": "tail",
+      "label_zh": "tail",
+      "prompts": [
+        "an animal tail region",
+        "a tail on an animal body",
+        "tampered animal tail"
+      ]
+    },
+    "hand": {
+      "label_en": "hand",
+      "label_zh": "hand",
+      "prompts": [
+        "a close-up photo of a hand",
+        "a hand region",
+        "a manipulated hand"
+      ]
+    },
+    "upper_body": {
+      "label_en": "upper body",
+      "label_zh": "upper body",
+      "prompts": [
+        "a human upper body region",
+        "a torso and shoulder region",
+        "upper body clothing region"
+      ]
+    },
+    "clothing": {
+      "label_en": "clothing",
+      "label_zh": "clothing",
+      "prompts": [
+        "a clothing region",
+        "a shirt or jacket region",
+        "tampered clothing area"
+      ]
+    },
+    "helmet": {
+      "label_en": "helmet",
+      "label_zh": "helmet",
+      "prompts": [
+        "a helmet region",
+        "sports helmet equipment",
+        "tampered helmet area"
+      ]
+    },
+    "shoe": {
+      "label_en": "shoe",
+      "label_zh": "shoe",
+      "prompts": [
+        "a shoe region",
+        "a footwear region",
+        "tampered shoe area"
+      ]
+    },
+    "jersey": {
+      "label_en": "jersey",
+      "label_zh": "jersey",
+      "prompts": [
+        "a sports jersey region",
+        "a player uniform region",
+        "tampered uniform area"
+      ]
+    },
+    "label": {
+      "label_en": "label",
+      "label_zh": "label",
+      "prompts": [
+        "a product label region",
+        "a printed label on an object",
+        "tampered label area"
+      ]
+    },
+    "logo": {
+      "label_en": "logo",
+      "label_zh": "logo",
+      "prompts": [
+        "a logo region",
+        "a brand logo on an object",
+        "tampered logo area"
+      ]
+    },
+    "object_surface": {
+      "label_en": "object surface",
+      "label_zh": "object surface",
+      "prompts": [
+        "an object surface region",
+        "a printed surface on an object",
+        "tampered object surface"
+      ]
+    },
+    "can": {
+      "label_en": "can",
+      "label_zh": "can",
+      "prompts": [
+        "a soda can region",
+        "a beverage can object",
+        "a printed can surface"
+      ]
+    },
+    "jar": {
+      "label_en": "jar",
+      "label_zh": "jar",
+      "prompts": [
+        "a jar region",
+        "a glass jar object",
+        "a jar label area"
+      ]
+    },
+    "plate": {
+      "label_en": "plate",
+      "label_zh": "plate",
+      "prompts": [
+        "a plate region",
+        "a food plate object",
+        "a plate with food"
+      ]
+    }
+  },
+  "cue_labels": {
+    "boundary": "边界不连续",
+    "texture": "纹理不一致",
+    "lighting": "光照不一致",
+    "shadow": "阴影异常",
+    "color": "颜色偏移",
+    "semantic": "语义不匹配"
+  },
+  "sentence_templates": {
+    "real": "这是一张“{caption}”的照片，未发现明显的篡改线索。",
+    "full_synthetic": "这是一张“{caption}”的照片，该图像更像是全图生成结果，整体纹理和结构存在合成感。",
+    "tampered": "这是一张“{caption}”的照片。在这张照片中，模型主要关注{region_phrase}（预测mask约占全图{area_pct:.1f}%）；具体表现为{cue_details}，因此判断为局部篡改。",
+    "forged": "这是一张“{caption}”的照片。在这张照片中，模型主要关注{region_phrase}（预测mask约占全图{area_pct:.1f}%）；具体表现为{cue_details}，因此判断为局部篡改。"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "class_names": [
+    "real",
+    "full_synthetic",
+    "tampered"
+  ],
+  "prompts": {
+    "real": [
+      "a real photo shared on social media",
+      "an authentic camera photo",
+      "a genuine unedited image",
+      "a natural real-world photograph"
+    ],
+    "full_synthetic": [
+      "an AI generated synthetic image",
+      "a fully fake image created by a generative model",
+      "a computer generated photorealistic image",
+      "a synthetic social media image"
+    ],
+    "tampered": [
+      "a tampered image with edited regions",
+      "a manipulated image with local forgery",
+      "a photo with partially modified content",
+      "an image where some regions are altered"
+    ]
+  }
+}

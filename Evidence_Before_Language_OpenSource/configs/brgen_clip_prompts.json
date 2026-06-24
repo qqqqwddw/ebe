@@ -1,0 +1,21 @@
+{
+  "class_names": [
+    "real",
+    "forged"
+  ],
+  "forgery_class": "forged",
+  "prompts": {
+    "real": [
+      "an authentic natural image",
+      "a real unedited photograph",
+      "a genuine image without localized generation",
+      "a pristine real-world photo"
+    ],
+    "forged": [
+      "an image with a locally generated forged region",
+      "a partially AI-generated image with edited regions",
+      "a localized AIGC forgery",
+      "an image where a stuff or background region has been generated"
+    ]
+  }
+}
